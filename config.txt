@@ -1,0 +1,485 @@
+{
+  "channelList": [
+    {
+      "name": "東森新聞_youtube",
+      "url": "https://www.youtube.com/watch?v=V1p33hqPrUk"
+    },    
+    {
+      "name": "東森財經_live",
+      "url": "https://www.youtube.com/channel/UCuzqko_GKcj9922M1gUo__w/live"
+    },
+    {
+      "name": "TVBS財經_live",
+      "url": "https://www.youtube.com/channel/UCYDaGPmMfSXViITpPYDKIcw/live"
+    },
+    {
+      "name": "三立財經_live",
+      "url": "https://www.youtube.com/channel/UCoNYj9OFHZn3ACmmeRCPwbA/live"
+    },
+    {
+      "name": "公視_live",
+      "url": "https://www.youtube.com/channel/UCXgIO9jJVsX5_2ideiSkfvA/live"
+    },
+    {
+      "name": "公視台語台_live",
+      "url": "https://www.youtube.com/channel/UCX6SRupi5lTDbIFJEOpReCQ/live"
+    },
+    {
+      "name": "公視新聞_live",
+      "url": "https://www.youtube.com/channel/UCexpzYDEnfmAvPSfG4xbcjA/live"
+    },
+    {
+      "name": "台視新聞_live",
+      "url": "https://www.youtube.com/channel/UC8ROUUjHzEQm-ndb69CX8Ww/live"
+    },
+    {
+      "name": "東森綜合台_live",
+      "url": "https://www.youtube.com/channel/UCet3uxeYnTk3n1acNCNlJgA/live"
+    },
+    {
+      "name": "華視綜藝頻道_live",
+      "url": "https://www.youtube.com/channel/UCdpxNQgqL3276yjrK03gMXA/live"
+    },
+    {
+      "name": "57怪奇物語_live",
+      "url": "https://www.youtube.com/channel/UC1vZbSVKcH6kt8p6vQ1-1xw/live"
+    },
+    {
+      "name": "大陸尋奇_live",
+      "url": "https://www.youtube.com/channel/UCXyzhBy7PVhd3JKyIB6ebEw/live"
+    },
+    {
+      "name": "飢餓遊戲_live",
+      "url": "https://www.youtube.com/channel/UCriy3vlLtiBov3nLdPLadUg/live"
+    },
+    {
+      "name": "綜藝玩很大_live",
+      "url": "https://www.youtube.com/channel/UCQU5uVTG8h9LToACKrm1LMA/live"
+    },
+    {
+      "name": "中視經典綜藝_live",
+      "url": "https://www.youtube.com/channel/UCcpJdrLttBz5bDBormbgwiw/live"
+    },
+    {
+      "name": "豬哥會社_live",
+      "url": "https://www.youtube.com/channel/UCAdqIKWKOCzugzxdqPAh0zA/live"
+    },
+    {
+      "name": "綜藝一級棒_live",
+      "url": "https://www.youtube.com/channel/UCtiGsleU1_kVek-sVNCEyYQ/live"
+    },
+    {
+      "name": "木棉花闔家歡_live1",
+      "url": "https://www.youtube.com/channel/UCCPYSMEnbeepGM7RU6qxyUA/streams",
+      "ytdl-options": {
+        "playlist_items": "1"
+      }
+    },
+    {
+      "name": "木棉花闔家歡_live2",
+      "url": "https://www.youtube.com/channel/UCCPYSMEnbeepGM7RU6qxyUA/streams",
+      "ytdl-options": {
+        "playlist_items": "2"
+      }
+    },
+    {
+      "name": "木棉花闔家歡_live3",
+      "url": "https://www.youtube.com/channel/UCCPYSMEnbeepGM7RU6qxyUA/streams",
+      "ytdl-options": {
+        "playlist_items": "3"
+      }
+    },
+    {
+      "name": "木棉花闔家歡_live4",
+      "url": "https://www.youtube.com/channel/UCCPYSMEnbeepGM7RU6qxyUA/streams",
+      "ytdl-options": {
+        "playlist_items": "4"
+      }
+    },
+    {
+      "name": "木棉花_live1",
+      "url": "https://www.youtube.com/channel/UCgdwtyqBunlRb-i-7PnCssQ/streams",
+      "ytdl-options": {
+        "playlist_items": "1"
+      }
+    },
+    {
+      "name": "木棉花_live2",
+      "url": "https://www.youtube.com/channel/UCgdwtyqBunlRb-i-7PnCssQ/streams",
+      "ytdl-options": {
+        "playlist_items": "2"
+      }
+    },
+    {
+      "name": "木棉花_live3",
+      "url": "https://www.youtube.com/channel/UCgdwtyqBunlRb-i-7PnCssQ/streams",
+      "ytdl-options": {
+        "playlist_items": "3"
+      }
+    },
+    {
+      "name": "木棉花_live4",
+      "url": "https://www.youtube.com/channel/UCgdwtyqBunlRb-i-7PnCssQ/streams",
+      "ytdl-options": {
+        "playlist_items": "4"
+      }
+    },
+    {
+      "name": "木棉花_live5",
+      "url": "https://www.youtube.com/channel/UCgdwtyqBunlRb-i-7PnCssQ/streams",
+      "ytdl-options": {
+        "playlist_items": "5"
+      }
+    },
+    {
+      "name": "木棉花_live6",
+      "url": "https://www.youtube.com/channel/UCgdwtyqBunlRb-i-7PnCssQ/streams",
+      "ytdl-options": {
+        "playlist_items": "6"
+      }
+    },
+    {
+      "name": "回歸線娛樂_live1",
+      "url": "https://www.youtube.com/channel/UCBxsPpM2YiwN6phyYgvc4Pw/streams",
+      "ytdl-options": {
+        "playlist_items": "1"
+      }
+    },
+    {
+      "name": "回歸線娛樂_live2",
+      "url": "https://www.youtube.com/channel/UCBxsPpM2YiwN6phyYgvc4Pw/streams",
+      "ytdl-options": {
+        "playlist_items": "2"
+      }
+    },
+    {
+      "name": "回歸線娛樂_live3",
+      "url": "https://www.youtube.com/channel/UCBxsPpM2YiwN6phyYgvc4Pw/streams",
+      "ytdl-options": {
+        "playlist_items": "3"
+      }
+    },
+    {
+      "name": "Ani-One_live1",
+      "url": "https://www.youtube.com/channel/UC45ONEZZfMDZCnEhgYmVu-A/streams",
+      "ytdl-options": {
+        "playlist_items": "1"
+      }
+    },
+    {
+      "name": "Ani-One_live2",
+      "url": "https://www.youtube.com/channel/UC45ONEZZfMDZCnEhgYmVu-A/streams",
+      "ytdl-options": {
+        "playlist_items": "2"
+      }
+    },
+    {
+      "name": "中天快點看劇_live1",
+      "url": "https://www.youtube.com/channel/UCSKidXchLNg_H96bGB-_aCA/streams",
+      "ytdl-options": {
+        "playlist_items": "1"
+      }
+    },
+    {
+      "name": "中天快點看劇_live2",
+      "url": "https://www.youtube.com/channel/UCSKidXchLNg_H96bGB-_aCA/streams",
+      "ytdl-options": {
+        "playlist_items": "2"
+      }
+    },
+    {
+      "name": "龍華電視_live1",
+      "url": "https://www.youtube.com/channel/UCOO5e4L6GqEw7K8_Vt2FcJw/streams",
+      "ytdl-options": {
+        "playlist_items": "1"
+      }
+    },
+    {
+      "name": "龍華電視_live2",
+      "url": "https://www.youtube.com/channel/UCOO5e4L6GqEw7K8_Vt2FcJw/streams",
+      "ytdl-options": {
+        "playlist_items": "2"
+      }
+    },
+    {
+      "name": "龍華電視_live3",
+      "url": "https://www.youtube.com/channel/UCOO5e4L6GqEw7K8_Vt2FcJw/streams",
+      "ytdl-options": {
+        "playlist_items": "3"
+      }
+    },
+    {
+      "name": "愛爾達影劇台_live1",
+      "url": "https://www.youtube.com/channel/UC42G_aqGPKozJq5clSG4vuA/streams",
+      "ytdl-options": {
+        "playlist_items": "1"
+      }
+    },
+    {
+      "name": "愛爾達影劇台_live2",
+      "url": "https://www.youtube.com/channel/UC42G_aqGPKozJq5clSG4vuA/streams",
+      "ytdl-options": {
+        "playlist_items": "2"
+      }
+    },
+    {
+      "name": "愛爾達影劇台_live3",
+      "url": "https://www.youtube.com/channel/UC42G_aqGPKozJq5clSG4vuA/streams",
+      "ytdl-options": {
+        "playlist_items": "3"
+      }
+    },
+    {
+      "name": "愛爾達綜合台_live1",
+      "url": "https://www.youtube.com/channel/UC1OmzW062Tci8eDdjrX-OHg/streams",
+      "ytdl-options": {
+        "playlist_items": "1"
+      }
+    },
+    {
+      "name": "愛爾達綜合台_live2",
+      "url": "https://www.youtube.com/channel/UC1OmzW062Tci8eDdjrX-OHg/streams",
+      "ytdl-options": {
+        "playlist_items": "2"
+      }
+    },
+    {
+      "name": "愛爾達綜合台_live3",
+      "url": "https://www.youtube.com/channel/UC1OmzW062Tci8eDdjrX-OHg/streams",
+      "ytdl-options": {
+        "playlist_items": "3"
+      }
+    },
+    {
+      "name": "愛爾達綜合台_live4",
+      "url": "https://www.youtube.com/channel/UC1OmzW062Tci8eDdjrX-OHg/streams",
+      "ytdl-options": {
+        "playlist_items": "4"
+      }
+    },
+    {
+      "name": "愛爾達綜合台_live5",
+      "url": "https://www.youtube.com/channel/UC1OmzW062Tci8eDdjrX-OHg/streams",
+      "ytdl-options": {
+        "playlist_items": "5"
+      }
+    },
+    {
+      "name": "中視經典戲劇_live1",
+      "url": "https://www.youtube.com/channel/UCnDaL2EvcjzQkeSOYUJ-_Pg/streams",
+      "ytdl-options": {
+        "playlist_items": "1"
+      }
+    },
+    {
+      "name": "中視經典戲劇_live2",
+      "url": "https://www.youtube.com/channel/UCnDaL2EvcjzQkeSOYUJ-_Pg/streams",
+      "ytdl-options": {
+        "playlist_items": "2"
+      }
+    },
+    {
+      "name": "中視經典戲劇_live3",
+      "url": "https://www.youtube.com/channel/UCnDaL2EvcjzQkeSOYUJ-_Pg/streams",
+      "ytdl-options": {
+        "playlist_items": "3"
+      }
+    },
+    {
+      "name": "台視時光機_live1",
+      "url": "https://www.youtube.com/channel/UCsxBbjyp60aPApMEz42V0aA/streams",
+      "ytdl-options": {
+        "playlist_items": "1"
+      }
+    },
+    {
+      "name": "台視時光機_live2",
+      "url": "https://www.youtube.com/channel/UCsxBbjyp60aPApMEz42V0aA/streams",
+      "ytdl-options": {
+        "playlist_items": "2"
+      }
+    },
+    {
+      "name": "台視時光機_live3",
+      "url": "https://www.youtube.com/channel/UCsxBbjyp60aPApMEz42V0aA/streams",
+      "ytdl-options": {
+        "playlist_items": "3"
+      }
+    },
+    {
+      "name": "台視時光機_live4",
+      "url": "https://www.youtube.com/channel/UCsxBbjyp60aPApMEz42V0aA/streams",
+      "ytdl-options": {
+        "playlist_items": "4"
+      }
+    },
+    {
+      "name": "台視時光機_live5",
+      "url": "https://www.youtube.com/channel/UCsxBbjyp60aPApMEz42V0aA/streams",
+      "ytdl-options": {
+        "playlist_items": "5"
+      }
+    },
+    {
+      "name": "台視時光機_live6",
+      "url": "https://www.youtube.com/channel/UCsxBbjyp60aPApMEz42V0aA/streams",
+      "ytdl-options": {
+        "playlist_items": "6"
+      }
+    },
+    {
+      "name": "華視戲劇_live1",
+      "url": "https://www.youtube.com/channel/UCwaaEghUjz2Xb23yxm85rCw/streams",
+      "ytdl-options": {
+        "playlist_items": "1"
+      }
+    },
+    {
+      "name": "華視戲劇_live2",
+      "url": "https://www.youtube.com/channel/UCwaaEghUjz2Xb23yxm85rCw/streams",
+      "ytdl-options": {
+        "playlist_items": "2"
+      }
+    },
+    {
+      "name": "民視戲劇館_live1",
+      "url": "https://www.youtube.com/channel/UCiMiEL1XRXANaypB2wEdr5w/streams",
+      "ytdl-options": {
+        "playlist_items": "1"
+      }
+    },
+    {
+      "name": "民視戲劇館_live2",
+      "url": "https://www.youtube.com/channel/UCiMiEL1XRXANaypB2wEdr5w/streams",
+      "ytdl-options": {
+        "playlist_items": "2"
+      }
+    },
+    {
+      "name": "民視戲劇館_live3",
+      "url": "https://www.youtube.com/channel/UCiMiEL1XRXANaypB2wEdr5w/streams",
+      "ytdl-options": {
+        "playlist_items": "3"
+      }
+    },
+    {
+      "name": "民視戲劇館_live4",
+      "url": "https://www.youtube.com/channel/UCiMiEL1XRXANaypB2wEdr5w/streams",
+      "ytdl-options": {
+        "playlist_items": "4"
+      }
+    },
+    {
+      "name": "民視戲劇館_live5",
+      "url": "https://www.youtube.com/channel/UCiMiEL1XRXANaypB2wEdr5w/streams",
+      "ytdl-options": {
+        "playlist_items": "5"
+      }
+    },
+    {
+      "name": "民視戲劇館_live6",
+      "url": "https://www.youtube.com/channel/UCiMiEL1XRXANaypB2wEdr5w/streams",
+      "ytdl-options": {
+        "playlist_items": "6"
+      }
+    },
+    {
+      "name": "八大劇樂部_live1",
+      "url": "https://www.youtube.com/channel/UCZ2EoLNz4EzAnAIKCGhiRzQ/streams",
+      "ytdl-options": {
+        "playlist_items": "1"
+      }
+    },
+    {
+      "name": "八大劇樂部_live2",
+      "url": "https://www.youtube.com/channel/UCZ2EoLNz4EzAnAIKCGhiRzQ/streams",
+      "ytdl-options": {
+        "playlist_items": "2"
+      }
+    },
+    {
+      "name": "八大劇樂部_live3",
+      "url": "https://www.youtube.com/channel/UCZ2EoLNz4EzAnAIKCGhiRzQ/streams",
+      "ytdl-options": {
+        "playlist_items": "3"
+      }
+    },
+    {
+      "name": "八大劇樂部_live4",
+      "url": "https://www.youtube.com/channel/UCZ2EoLNz4EzAnAIKCGhiRzQ/streams",
+      "ytdl-options": {
+        "playlist_items": "4"
+      }
+    },
+    {
+      "name": "三立戲劇_live1",
+      "url": "https://www.youtube.com/channel/UC0Bp71S54Jsw9XsapPoUVFQ/streams",
+      "ytdl-options": {
+        "playlist_items": "1"
+      }
+    },
+    {
+      "name": "三立戲劇_live2",
+      "url": "https://www.youtube.com/channel/UC0Bp71S54Jsw9XsapPoUVFQ/streams",
+      "ytdl-options": {
+        "playlist_items": "2"
+      }
+    },
+    {
+      "name": "三立戲劇_live3",
+      "url": "https://www.youtube.com/channel/UC0Bp71S54Jsw9XsapPoUVFQ/streams",
+      "ytdl-options": {
+        "playlist_items": "3"
+      }
+    },
+    {
+      "name": "三立娛樂_live1",
+      "url": "https://www.youtube.com/channel/UCPARDnYdJQBJID-qyefVKcw/streams",
+      "ytdl-options": {
+        "playlist_items": "1"
+      }
+    },
+    {
+      "name": "三立娛樂_live2",
+      "url": "https://www.youtube.com/channel/UCPARDnYdJQBJID-qyefVKcw/streams",
+      "ytdl-options": {
+        "playlist_items": "2"
+      }
+    },
+    {
+      "name": "三立娛樂_live3",
+      "url": "https://www.youtube.com/channel/UCPARDnYdJQBJID-qyefVKcw/streams",
+      "ytdl-options": {
+        "playlist_items": "3"
+      }
+    },
+    {
+      "name": "Vidol TV_live1",
+      "url": "https://www.youtube.com/channel/UCTQ-gSOpuLtgQarXw3XVmyQ/streams",
+      "ytdl-options": {
+        "playlist_items": "1"
+      }
+    },
+    {
+      "name": "Vidol TV_live2",
+      "url": "https://www.youtube.com/channel/UCTQ-gSOpuLtgQarXw3XVmyQ/streams",
+      "ytdl-options": {
+        "playlist_items": "2"
+      }
+    },
+    {
+      "name": "Vidol TV_live3",
+      "url": "https://www.youtube.com/channel/UCTQ-gSOpuLtgQarXw3XVmyQ/streams",
+      "ytdl-options": {
+        "playlist_items": "3"
+      }
+    },
+    {
+      "name": "Vidol TV_live4",
+      "url": "https://www.youtube.com/channel/UCTQ-gSOpuLtgQarXw3XVmyQ/streams",
+      "ytdl-options": {
+        "playlist_items": "4"
+      }
+    }    
+  ]
+}

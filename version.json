@@ -1,6 +1,6 @@
 {
-  "versionCode": 170002,
-  "versionName": "17.0.2",
-  "apkUrl": "https://github.com/pupi92002/androidnews/releases/download/v17.0.2/androidtv-news-17.0.2.apk",
-  "changelog": "移除選單中的「新增頻道」按鈕"
+  "versionCode": 170003,
+  "versionName": "17.0.3",
+  "apkUrl": "https://github.com/pupi92002/androidnews/releases/download/v17.0.3/androidtv-news-17.0.3.apk",
+  "changelog": "Play Protect 警告消除、數字鍵自動倒數切台、返回上台"
 }
